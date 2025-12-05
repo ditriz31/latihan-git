@@ -1,0 +1,5 @@
+# Mengabaikan file hasil kompilasi Java
+*.class
+
+# Mengabaikan folder output
+out/
